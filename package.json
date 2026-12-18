@@ -1,0 +1,10 @@
+{
+  "name": "@magpie-community/tools-weather",
+  "version": "0.1.0",
+  "description": "Weather for a place (current conditions, today, 7-day forecast) as a tool for every agent, through magpie's MCP server; Open-Meteo, no API key",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "test.mjs", "README.md"],
+  "keywords": ["magpie", "magpie-tools", "mcp", "opencode", "opencode-plugin", "weather", "forecast", "open-meteo"],
+  "license": "MIT"
+}
