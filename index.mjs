@@ -1,4 +1,4 @@
-溪河// Weather as a tool magpie offers every agent (its MCP server
+// Weather as a tool magpie offers every agent (its MCP server
 // /mcp/magpie/tools), ported from the skillflow JS skill weather.js.
 // Open-Meteo geocoding + forecast: no API key, no other dependency.
 
