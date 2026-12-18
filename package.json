@@ -1,5 +1,5 @@
 {
-  "name": "@magpie-community/tools-weather",
+  "name": "tools-weather",
   "version": "0.1.0",
   "description": "Weather for a place (current conditions, today, 7-day forecast) as a tool for every agent, through magpie's MCP server; Open-Meteo, no API key",
   "type": "module",
